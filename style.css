@@ -1,0 +1,14 @@
+:root { color-scheme: light; font-family: "Segoe UI", Arial, sans-serif; color: #18263a; background: #f4f7fb; }
+body { margin: 0; line-height: 1.65; }
+header { background: #152640; color: white; padding: 18px max(24px, calc((100% - 920px) / 2)); }
+nav { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+nav strong { font-size: 21px; margin-right: auto; }
+nav a { color: #dce9ff; }
+main { max-width: 840px; margin: 36px auto; padding: 32px; background: white; border: 1px solid #dce4ef; border-radius: 14px; }
+h1, h2 { line-height: 1.25; color: #152640; }
+h1 { font-size: 34px; margin-top: 0; }
+h2 { margin-top: 30px; font-size: 21px; }
+a { color: #1759a6; overflow-wrap: anywhere; }
+.meta { color: #51647c; }
+footer { max-width: 920px; margin: 0 auto 32px; color: #51647c; padding: 0 20px; }
+@media (max-width: 600px) { main { margin: 12px; padding: 20px; } h1 { font-size: 28px; } }
